@@ -10,4 +10,4 @@
 > **Project by Shashwat**  
 > [GitHub Repository Link](https://github.com/Shashwat9002/TimeTable-Maker)
 >  
-> © 2025 [Your Name]. All rights reserved.
+> © 2025 [Shashwat Tiwari]. All rights reserved.
