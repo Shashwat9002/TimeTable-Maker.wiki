@@ -148,12 +148,6 @@ The Teacher Timetable Generator is a Python-based application designed to automa
 - Allow dynamic handling of classes, periods, and subjects.
 
 ---
-### Contact Information
-
-**Name:** Shashwat Tiwari  
-**Email:** progrmmngmaster@gmail.com
-
----
 
 Feel free to modify and contribute to the project!
 Thanks for giving you Precious Time!!!!
