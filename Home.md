@@ -135,7 +135,7 @@ The Teacher Timetable Generator is a Python-based application designed to automa
 1. Ensure that the `teachers.txt` file is in the same directory as the Python script.
 2. Run the Python script:
    ```
-   python timetable_generator.py
+   python main.py
    ```
 3. Enter the names of any absent teachers when prompted.
 4. The timetable will be generated and saved as `timetable.xlsx` in the same directory.
